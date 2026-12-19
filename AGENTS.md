@@ -8,3 +8,8 @@ Jeu Android d'exploration cosy. Lire la documentation des versions et les tests 
 - Do not overwrite existing work.
 - Update docs/CHATGPT_PROJECT_HISTORY.md with relevant user and assistant messages when exact text and dates are supplied; label any summaries as non-verbatim.
 - Never invent missing conversation logs or timestamps. Keep the repository's publication constraints in mind.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
