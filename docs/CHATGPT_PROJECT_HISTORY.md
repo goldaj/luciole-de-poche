@@ -33,3 +33,10 @@ Assistant — Résumé reconstruit, non verbatim : travail d'identification et d
 **Assistant (résumé reconstruit, non verbatim)** : revue des gros dépôts et amélioration isolée sur `chatgpt/review-20261024`. QA : erreurs d'exécution externe converties en diagnostics lisibles ; tests unitaires du lanceur QA intégrés à la CI.
 
 **Validation et confiance** : confiance élevée sur la portée du changement ; aucune exécution locale des tests ne peut être attestée depuis l'accès GitHub disponible. Consulter les statuts GitHub Actions de la PR avant intégration. Aucune modification de `main`/`develop`, aucun déploiement. Codex doit inspecter le diff, relancer les tests et choisir les commits à intégrer sans écraser son travail.
+
+## 2026-12-26 — Vérifier la configuration Android et le chargement WebView
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les profils Android et WebView concordent sur les sources actuelles et quinze cas négatifs. Aucun changement de version ou de contenu. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
